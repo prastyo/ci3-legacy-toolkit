@@ -1,0 +1,25 @@
+{
+    "name": "prastyo/ci3-legacy-toolkit",
+    "description": "Reusable utilities for PHP 5.6 and CodeIgniter 3 legacy applications",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=5.6"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "~5.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ci3LegacyToolkit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "classmap": [
+            "tests/"
+        ]
+    },
+    "scripts": {
+        "test": "phpunit --configuration phpunit.xml.dist"
+    }
+}
